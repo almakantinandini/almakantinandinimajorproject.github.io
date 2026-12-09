@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Autonomous DevOps Fault Localization and Triaging of Multi-Tier Backend Software Bug Severity Levels</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Global Application Header -->
+  <header class="app-header">
+    <h1>Autonomous DevOps Fault Localization and Triaging of Multi-Tier Backend Software Bug Severity Levels</h1>
+    <div class="header-meta">
+      <span class="badge badge-web">GitHub Pages Static Web Edition</span>
+      <button id="btn-xai-settings" class="btn btn-sm btn-gold" type="button" title="Optional Gemini XAI Key">Gemini XAI Config</button>
+    </div>
+  </header>
+
+  <!-- Dynamic Workspace Container -->
+  <main id="workspace" class="workspace"></main>
+
+  <!-- Hidden File Inputs -->
+  <input id="admin-csv-file" type="file" accept=".csv" hidden />
+  <input id="user-csv-file" type="file" accept=".csv" hidden />
+
+  <!-- Modal Overlay -->
+  <div id="modal-overlay" class="modal-overlay hidden" role="dialog" aria-modal="true">
+    <div id="modal-box" class="modal-box">
+      <div id="modal-header" class="modal-header">
+        <span id="modal-title">Modal</span>
+        <button id="modal-close" class="modal-close" type="button" aria-label="Close">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
